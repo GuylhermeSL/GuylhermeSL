@@ -1,6 +1,6 @@
 ## Sobre mim
 
-Meu nome é Guylherme Santos, tenho 19 anos e sou um desenvolvedor com foco no Full-Stack. Atualmente, estou no 4º período de Sistemas de Informação na Universidade Federal do Piauí (UFPI). 
+Meu nome é Guylherme Santos, tenho 19 anos e sou um estudante com foco no Full-Stack. Atualmente, estou no 4º período de Sistemas de Informação na Universidade Federal do Piauí (UFPI). 
 ## Linguagens e Tecnologias
 
 <div align="left">
